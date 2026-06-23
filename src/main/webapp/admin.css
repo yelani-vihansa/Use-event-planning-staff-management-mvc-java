@@ -1,0 +1,259 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css?family=Poppins:wght@400;600%display=swap");
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    display: flex;
+}
+
+.sidebar{
+    position: sticky;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 140px;
+    height: 100vh;
+    padding: 0 1.7rem;
+    color: whitesmoke;
+    overflow: hidden;
+    transition: all 0.5 linear;
+    background: rgba(113, 99, 186, 255);  
+}
+.sidebar:hover{
+    width: 300px;
+    transition:0.8S;
+    
+}
+
+.logo{
+    height: 100px;
+    padding: 20px;
+}
+.menu{
+    height:90%;
+    position: relative;
+    list-style:none;
+    padding: 0;
+}
+.menu li{
+    padding: 2rem;
+    margin :8px 0;
+    border-radius: 10px;
+    transition: all 0.5s ease-in-out;
+}
+.menu li:hover,
+.active{
+    background: gray;
+}
+.menu a{
+    color: aliceblue;
+    font-size: 15px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap:2rem;
+
+}
+.menu a span{
+    overflow: hidden;
+
+}
+.menu a i{
+    font-size: 1.5rem;
+
+}
+
+.logout{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width:100%;
+}
+
+.main-content{
+    position: relative;
+    background: rgb(236, 192, 192);
+    width: 100%;
+    padding: 2rem;
+}
+
+.User-info img{
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+.header-wrap{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background: white;
+    border-radius: 10px;
+    padding: 10px 2rem;
+    margin-bottom: 1rem;
+}
+.User-info{
+    display: flex;
+    align-self: center;
+  }
+ 
+ .search-box{
+    background: rgb(236, 192, 192);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 12px;
+ } 
+ .search-box input{
+    background: transparent;
+    padding: 10px;   
+ }
+ .search-box i:hover{
+    cursor: pointer;
+    transform: scale(1.5);
+    transition: 0.5s;
+ }
+ .card-container{
+    background: white;
+    padding: 5rem;
+    border-radius: 15px;
+ }
+ .card-wrap{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem; 
+ }
+ .main-title{
+    padding-bottom: 10px;
+    font-size: 15px;
+    
+ }
+ .payment-card{
+    background: rgb(236, 192, 192);
+    border-radius: 10px;
+    padding: 2rem;
+    width: 250px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.5s ease-in-out;
+ }
+ .payment-card:hover{
+    transform: translateY(-5px)
+ }
+ .card-headder{
+    display: flex ;
+ }
+ .payment-card .fa-credit-card, .fa-person, .fa-gift, .fa-ticket{
+    color:white;
+    padding: 1rem;
+    height: 60px;
+    width: 60px;
+    text-align: center;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    background:red; 
+ }
+
+/*card color css */
+.light-red{
+    background: rgb(251,233,233);
+}
+.light-purple{
+    background: rgb(236, 155, 236);
+}
+.light-green{
+    background: rgb(164, 218, 164);
+}
+.light-blue{
+    background: rgb(178, 178, 243);
+}
+.dark-red{
+    background: red;
+}
+.dark-purple{
+    background: purple;
+}
+.dark-green{
+    background: green;
+}
+.dark-blue{
+    background: blue;
+}
+
+/* Dark Mode Styles */
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-mode .sidebar {
+    background: #1f1f1f;
+}
+
+.dark-mode .main-content {
+    background: #444141;
+}
+
+.dark-mode .header-wrap {
+    background: #1f1f1f;
+}
+
+.dark-mode .card-container {
+    background: #1f1f1f;
+}
+
+.dark-mode .payment-card {
+    background: #454444;
+}
+
+.dark-mode .search-box {
+    background: #2a2a2a;
+}
+
+.dark-mode .menu a {
+    color: #cfcfcf;
+}
+
+.dark-mode .menu li:hover,
+.dark-mode .menu .active {
+    background: #5f5e5e;
+}
+
+.dark-mode .payment-card .fa-credit-card,
+.dark-mode .payment-card .fa-person,
+.dark-mode .payment-card .fa-gift,
+.dark-mode .payment-card .fa-ticket {
+    background: #444;
+}
+
+.dark-mode .payment-card .title,
+.dark-mode .payment-card .amount-value {
+    color: #fff;
+}
+
+.dark-mode .main-title {
+    color: #fff;
+}
+
+.dark-mode .User-info img {
+    border: 2px solid #fff;
+}
+
+.dark-mode .search-box input {
+    color: #fff;
+}
+
+.dark-mode .header-title h1,
+.dark-mode .header-title span {
+    color: #fff;
+}

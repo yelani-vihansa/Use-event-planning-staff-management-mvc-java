@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+
+
+     <servlet>
+     	<servlet-name>insertServelet</servlet-name>
+     	<servlet-class>StaffPackage.insertServelet</servlet-class>
+     </servlet>
+     
+     
+     <servlet-mapping>
+     	<servlet-name>insertServelet</servlet-name>
+     	<url-pattern>/insertServelet</url-pattern>
+     </servlet-mapping>
+     
+     
+     <servlet>
+     	<servlet-name>staffGetAllServelet</servlet-name>
+     	<servlet-class>StaffPackage.staffGetAllServelet</servlet-class>
+     </servlet>
+     
+     
+     <servlet-mapping>
+     	<servlet-name>staffGetAllServelet</servlet-name>
+     	<url-pattern>/staffGetAllServelet</url-pattern>
+     </servlet-mapping>
+     
+     
+     <servlet>
+     	<servlet-name>UpdateServelet</servlet-name>
+     	<servlet-class>StaffPackage.UpdateServelet</servlet-class>
+     </servlet>
+     
+     
+     <servlet-mapping>
+     	<servlet-name>UpdateServelet</servlet-name>
+     	<url-pattern>/UpdateServelet</url-pattern>
+     </servlet-mapping>
+     
+     
+     <servlet>
+     	<servlet-name>DeleteServelet</servlet-name>
+     	<servlet-class>StaffPackage.DeleteServelet</servlet-class>
+     </servlet>
+     
+     
+     <servlet-mapping>
+     	<servlet-name>DeleteServelet</servlet-name>
+     	<url-pattern>/DeleteServelet</url-pattern>
+     </servlet-mapping>
+     
+
+
+</web-app>

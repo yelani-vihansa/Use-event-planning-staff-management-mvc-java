@@ -1,0 +1,15 @@
+# Build output
+build/
+bin/
+out/
+target/
+
+# Compiled classes
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
